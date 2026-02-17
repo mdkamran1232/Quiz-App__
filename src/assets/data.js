@@ -1,0 +1,50 @@
+export const data = [
+    {
+      question: "What is the national game of India?",
+      option1: "Hockey",
+      option2: "Cricket",
+      option3: "BasketBall",
+      option4: "Badminton",
+      ans: 1,
+    },
+    {
+      question: "Which continent has the highest number of countries?",
+      option1: "Asia",
+      option2: "Europe",
+      option3: "North America",
+      option4: "Africa",
+      ans: 4,
+    },
+    {
+      question: "Junk e-mail is also called?",
+      option1: "Spam",
+      option2: "Fake",
+      option3: "Archived",
+      option4: "Bin",
+      ans: 1,
+    },
+    {
+      question: "A computer cannot BOOT if it does not have the?",
+      option1: "Application Software",
+      option2: "Internet",
+      option3: "Operating System",
+      option4: "Mouse",
+      ans: 3,
+    },
+    {
+      question: "First page of Website is termed as?",
+      option1: "Index Page",
+      option2: "Homepage",
+      option3: "Sitemap",
+      option4: "Pen Drive",
+      ans: 2,
+    },
+    {
+      question: "What is the capital of Uttar Pradesh?",
+      option1:"Mumbai",
+      option2:"Lucknow",
+      option3:"Patna",
+      option4:"Bhopal",
+      ans: 2,
+    }
+  ];
